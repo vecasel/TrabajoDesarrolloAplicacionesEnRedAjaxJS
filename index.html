@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Inicio • TechBits</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+
+<script src="lab.js"></script>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Ir al inicio">TechBits • Blog</a>
+    <nav class="primary-nav" aria-label="Navegación principal">
+      <a class="nav__link is-active" href="index.html" aria-current="page">Inicio</a>
+      <a class="nav__link" href="posts/post1.html">5G</a>
+      <a class="nav__link" href="posts/post2.html">IA</a>
+      <a class="nav__link" href="posts/post3.html">Docker</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Explora tecnología en píldoras</h1>
+    <p class="meta">Tres entradas destacadas: 5G, IA generativa vs tradicional y Docker.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="posts/post1.html">Leer la primera entrada</a>
+      <a class="btn btn--ghost" href="posts/post2.html">Ver IA</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="lista-articulos">
+    <h2 id="lista-articulos" class="visually-hidden">Artículos</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="assets/antenna.svg" alt="Ilustración de antena 5G" />
+        <div class="content">
+          <span class="badge">Redes</span>
+          <h3><a class="card__link" href="posts/post1.html">¿Qué es 5G y cómo funciona?</a></h3>
+          <p>Velocidades gigabit, baja latencia y casos de uso reales.</p>
+          <a class="btn btn--tiny" href="posts/post1.html">Leer</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/ai.svg" alt="Ilustración IA" />
+        <div class="content">
+          <span class="badge">Inteligencia Artificial</span>
+          <h3><a class="card__link" href="posts/post2.html">IA generativa vs IA tradicional</a></h3>
+          <p>De clasificadores a modelos que generan contenido: diferencias y usos.</p>
+          <a class="btn btn--tiny" href="posts/post2.html">Leer</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/docker.svg" alt="Ilustración Docker" />
+        <div class="content">
+          <span class="badge">DevOps</span>
+          <h3><a class="card__link" href="posts/post3.html">Docker y contenedores</a></h3>
+          <p>Empaqueta, distribuye y ejecuta aplicaciones de forma portátil.</p>
+          <a class="btn btn--tiny" href="posts/post3.html">Leer</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<section class="lab">
+  <div class="container">
+    <h2>Laboratorio: Tecnologías JavaScript y AJAX</h2>
+
+    <!-- EJERCICIO JS 1: PALÍNDROMO -->
+    <section aria-labelledby="ej1-titulo">
+      <h3 id="ej1-titulo">Ejercicio JS 1 – Detectar palíndromos</h3>
+      <p>Introduce una cadena y comprueba si es un palíndromo.</p>
+      <label for="palindromo-input">Cadena:</label>
+      <input type="text" id="palindromo-input" />
+      <button type="button" id="palindromo-btn">Comprobar</button>
+      <p id="palindromo-salida" class="lab-output"></p>
+    </section>
+
+    <!-- EJERCICIO JS 2: MAYOR DE DOS NÚMEROS -->
+    <section aria-labelledby="ej2-titulo">
+      <h3 id="ej2-titulo">Ejercicio JS 2 – Mayor de dos números</h3>
+      <p>Introduce dos números y muestra cuál es el mayor.</p>
+      <label for="mayor-num1">Número 1:</label>
+      <input type="number" id="mayor-num1" />
+      <label for="mayor-num2">Número 2:</label>
+      <input type="number" id="mayor-num2" />
+      <button type="button" id="mayor-btn">Comparar</button>
+      <p id="mayor-salida" class="lab-output"></p>
+    </section>
+
+    <!-- EJERCICIO JS 3: VOCALAS QUE APARECEN -->
+    <section aria-labelledby="ej3-titulo">
+      <h3 id="ej3-titulo">Ejercicio JS 3 – Vocales que aparecen</h3>
+      <p>Introduce una frase y se mostrarán las vocales que aparecen en ella.</p>
+      <label for="vocales-frase">Frase:</label>
+      <input type="text" id="vocales-frase" />
+      <button type="button" id="vocales-btn">Mostrar vocales</button>
+      <p id="vocales-salida" class="lab-output"></p>
+    </section>
+
+    <!-- EJERCICIO JS 4: CUENTAS DE VOCALAS -->
+    <section aria-labelledby="ej4-titulo">
+      <h3 id="ej4-titulo">Ejercicio JS 4 – Cuenta de cada vocal</h3>
+      <p>Introduce una frase y se mostrará cuántas veces aparece cada vocal.</p>
+      <label for="contar-frase">Frase:</label>
+      <input type="text" id="contar-frase" />
+      <button type="button" id="contar-btn">Contar vocales</button>
+      <div id="contar-salida" class="lab-output"></div>
+    </section>
+
+    <!-- BLOQUE AJAX -->
+    <section aria-labelledby="ajax-titulo">
+      <h3 id="ajax-titulo">AJAX – Carga de contenidos y estados de la petición</h3>
+      <p>
+        Al cargar la página, la caja de texto muestra la URL actual. Al pulsar
+        el botón se realiza una petición AJAX y se muestran el contenido, los
+        estados, las cabeceras y el código de estado de la respuesta.
+      </p>
+
+      <label for="ajax-url">URL a cargar:</label>
+      <input type="text" id="ajax-url" size="60" />
+      <button type="button" id="ajax-btn">Mostrar contenidos</button>
+
+      <h4>Estados de la petición</h4>
+      <p id="ajax-estado" class="lab-output"></p>
+
+      <h4>Contenidos</h4>
+      <pre id="ajax-contenido" class="lab-box"></pre>
+
+      <h4>Cabeceras HTTP de la respuesta</h4>
+      <pre id="ajax-cabeceras" class="lab-box"></pre>
+
+      <h4>Código de estado</h4>
+      <p id="ajax-codigo" class="lab-output"></p>
+    </section>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container footer__content">
+    <small>© 2025 TechBits Blog · Hecho con HTML + CSS</small>
+    <nav class="footer-nav" aria-label="Navegación secundaria">
+      <a href="posts/post1.html">5G</a>
+      <a href="posts/post2.html">IA</a>
+      <a href="posts/post3.html">Docker</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
